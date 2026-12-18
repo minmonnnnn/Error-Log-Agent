@@ -1,0 +1,5 @@
+2026-02-21 22:18:30 [LINE2] [Press Station PS1] INFO  Air supply pressure 6.1 bar
+2026-02-21 22:19:05 [LINE2] [Press Station PS1] WARN  Air supply pressure 4.2 bar (min 5.5)
+2026-02-21 22:19:12 [LINE2] [Press Station PS1] ERROR E-PNE-331 Low pneumatic pressure, clamp cylinder C4 did not reach position
+2026-02-21 22:19:12 [LINE2] [Press Station PS1] ERROR E-PNE-331 Press cycle inhibited
+2026-02-21 22:20:00 [LINE2] [Press Station PS1] INFO  Audible hissing reported near manifold M2

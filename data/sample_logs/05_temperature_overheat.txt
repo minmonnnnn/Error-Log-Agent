@@ -1,0 +1,5 @@
+2026-04-02 11:30:00 [LINE5] [Reflow Oven RO1] INFO  Zone 3 setpoint 245 C
+2026-04-02 11:34:18 [LINE5] [Reflow Oven RO1] WARN  Zone 3 temperature 261 C (limit 255 C)
+2026-04-02 11:34:41 [LINE5] [Reflow Oven RO1] ERROR E-TMP-409 Zone 3 overtemperature 273 C, heaters off
+2026-04-02 11:34:41 [LINE5] [Reflow Oven RO1] ERROR E-TMP-409 Conveyor halted, boards inside oven
+2026-04-02 11:36:02 [LINE5] [Reflow Oven RO1] INFO  Cooling fan F3 current reads 0.0A

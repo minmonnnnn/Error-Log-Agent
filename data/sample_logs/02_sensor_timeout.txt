@@ -1,0 +1,4 @@
+2026-02-03 14:05:02 [LINE1] [Pick-and-Place PP2] WARN  Vision sensor VS-12 response delayed (480 ms)
+2026-02-03 14:05:04 [LINE1] [Pick-and-Place PP2] ERROR E-SNS-117 Sensor VS-12 timeout after 500 ms
+2026-02-03 14:05:04 [LINE1] [Pick-and-Place PP2] ERROR E-SNS-117 Part presence unknown, cycle aborted
+2026-02-03 14:05:20 [LINE1] [Pick-and-Place PP2] INFO  Operator restarted cycle, error repeated 3 times

@@ -1,0 +1,4 @@
+2026-01-15 08:42:11 [LINE3] [Conveyor Motor M3] WARN  Motor current 14.8A exceeds rated 11.0A
+2026-01-15 08:42:13 [LINE3] [Conveyor Motor M3] ERROR E-OC-204 Overcurrent trip, drive disabled
+2026-01-15 08:42:13 [LINE3] [Conveyor Motor M3] INFO  Conveyor stopped, upstream buffer filling
+2026-01-15 08:42:40 [LINE3] [Conveyor Motor M3] ERROR E-OC-204 Reset attempt failed, overcurrent persists

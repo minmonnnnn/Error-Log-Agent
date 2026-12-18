@@ -1,0 +1,5 @@
+2026-03-09 03:51:44 [LINE4] [Packaging Cell PK1] ERROR E-COM-052 PLC-01 lost communication with remote I/O rack R2
+2026-03-09 03:51:44 [LINE4] [Packaging Cell PK1] ERROR E-COM-052 Profinet watchdog timeout, outputs set to safe state
+2026-03-09 03:51:50 [LINE4] [Packaging Cell PK1] WARN  Switch SW-4B port 6 link down
+2026-03-09 03:52:30 [LINE4] [Packaging Cell PK1] INFO  Link restored after 40 s, E-COM-052 cleared
+2026-03-09 03:58:12 [LINE4] [Packaging Cell PK1] ERROR E-COM-052 PLC-01 lost communication with remote I/O rack R2

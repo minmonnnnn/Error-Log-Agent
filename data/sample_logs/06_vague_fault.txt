@@ -1,0 +1,1 @@
+machine stopped again around lunch, display just says FAULT and the light is red. restarted it and it ran for a bit then stopped. not sure what line, think its the one near the loading dock
